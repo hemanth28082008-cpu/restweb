@@ -1,5 +1,6 @@
 # Ex.07 Restaurant Website
-## Date:
+## Date:6/12/2026
+## reg no:26012149
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
